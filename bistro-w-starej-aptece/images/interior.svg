@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="wall" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a1a10;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a0f06;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="lamp1" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" style="stop-color:#D4AF37;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#1a0f06;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#wall)"/>
+  <rect width="800" height="500" fill="url(#lamp1)"/>
+  <!-- Brick pattern -->
+  <g opacity="0.15">
+    <rect x="0" y="0" width="110" height="40" rx="2" fill="#8B4513" stroke="#2a1a10" stroke-width="1"/>
+    <rect x="115" y="0" width="110" height="40" rx="2" fill="#8B4513" stroke="#2a1a10" stroke-width="1"/>
+    <rect x="230" y="0" width="110" height="40" rx="2" fill="#8B4513" stroke="#2a1a10" stroke-width="1"/>
+    <rect x="345" y="0" width="110" height="40" rx="2" fill="#8B4513" stroke="#2a1a10" stroke-width="1"/>
+    <rect x="460" y="0" width="110" height="40" rx="2" fill="#8B4513" stroke="#2a1a10" stroke-width="1"/>
+    <rect x="575" y="0" width="110" height="40" rx="2" fill="#8B4513" stroke="#2a1a10" stroke-width="1"/>
+    <rect x="690" y="0" width="110" height="40" rx="2" fill="#8B4513" stroke="#2a1a10" stroke-width="1"/>
+    <rect x="55" y="45" width="110" height="40" rx="2" fill="#8B4513" stroke="#2a1a10" stroke-width="1"/>
+    <rect x="170" y="45" width="110" height="40" rx="2" fill="#8B4513" stroke="#2a1a10" stroke-width="1"/>
+    <rect x="285" y="45" width="110" height="40" rx="2" fill="#8B4513" stroke="#2a1a10" stroke-width="1"/>
+    <rect x="400" y="45" width="110" height="40" rx="2" fill="#8B4513" stroke="#2a1a10" stroke-width="1"/>
+    <rect x="515" y="45" width="110" height="40" rx="2" fill="#8B4513" stroke="#2a1a10" stroke-width="1"/>
+    <rect x="630" y="45" width="110" height="40" rx="2" fill="#8B4513" stroke="#2a1a10" stroke-width="1"/>
+  </g>
+  <!-- Pharmacy shelves -->
+  <rect x="0" y="100" width="200" height="300" fill="#1a0f06" opacity="0.7"/>
+  <rect x="10" y="110" width="180" height="10" rx="2" fill="#8B6914" opacity="0.8"/>
+  <rect x="10" y="200" width="180" height="10" rx="2" fill="#8B6914" opacity="0.8"/>
+  <rect x="10" y="290" width="180" height="10" rx="2" fill="#8B6914" opacity="0.8"/>
+  <!-- Old pharmacy bottles -->
+  <rect x="20" y="130" width="20" height="65" rx="5" fill="#556B2F" opacity="0.8"/>
+  <rect x="50" y="140" width="15" height="55" rx="4" fill="#8B0000" opacity="0.8"/>
+  <rect x="75" y="125" width="25" height="70" rx="5" fill="#2F4F4F" opacity="0.8"/>
+  <rect x="110" y="135" width="18" height="60" rx="4" fill="#8B6914" opacity="0.8"/>
+  <rect x="140" y="128" width="22" height="67" rx="5" fill="#556B2F" opacity="0.8"/>
+  <!-- Table -->
+  <ellipse cx="500" cy="440" rx="200" ry="30" fill="#0a0604" opacity="0.5"/>
+  <rect x="440" y="280" width="120" height="165" rx="5" fill="#3d2010"/>
+  <rect x="430" y="270" width="140" height="20" rx="4" fill="#5a3018"/>
+  <!-- Plate and food -->
+  <ellipse cx="500" cy="280" rx="70" ry="20" fill="#f5f0e8"/>
+  <ellipse cx="500" cy="278" rx="55" ry="16" fill="#e8d5b0"/>
+  <circle cx="500" cy="274" r="30" fill="#c8860a" opacity="0.8"/>
+  <circle cx="485" cy="270" r="8" fill="#556B2F" opacity="0.7"/>
+  <circle cx="512" cy="272" r="6" fill="#8B0000" opacity="0.7"/>
+  <!-- Candle -->
+  <rect x="560" y="220" width="12" height="50" rx="3" fill="#f5f0e8"/>
+  <ellipse cx="566" cy="220" rx="7" ry="4" fill="#e8d5b0"/>
+  <path d="M566,218 Q568,205 566,200 Q564,205 566,218" fill="#D4AF37"/>
+  <circle cx="566" cy="200" r="4" fill="#ff6600" opacity="0.8"/>
+  <radialGradient id="flame" cx="50%" cy="100%" r="100%">
+    <stop offset="0%" style="stop-color:#ffcc00;stop-opacity:1" />
+    <stop offset="100%" style="stop-color:#ff6600;stop-opacity:0" />
+  </radialGradient>
+  <ellipse cx="566" cy="210" rx="20" ry="25" fill="#ffcc00" opacity="0.1"/>
+</svg>
