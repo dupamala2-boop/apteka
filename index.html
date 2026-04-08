@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bistro w Starej Aptece — wyjątkowe miejsce na Rynku w Bielsku-Białej. Autorska kuchnia, rzemieślnicze kawy, kameralna atmosfera zabytkowej apteki. Ocena 4,7/5 na podstawie 181 opinii." />
+  <meta name="keywords" content="bistro bielsko-biała, restauracja rynek bielsko, stara apteka bistro, dobre jedzenie bielsko" />
+  <meta property="og:title" content="Bistro w Starej Aptece | Bielsko-Biała" />
+  <meta property="og:description" content="Autorska kuchnia w zabytkowej aptece na Rynku. Ocena 4,7 ★" />
+  <meta property="og:type" content="restaurant" />
+  <title>Bistro w Starej Aptece | Bielsko-Biała</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Lato:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================
+       NAVIGATION
+       ============================ -->
+  <nav id="navbar" aria-label="Nawigacja główna">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Strona główna">
+        <img src="favicon.svg" alt="Logo Bistro w Starej Aptece" width="38" height="38" />
+        <span class="nav-logo-text">
+          Bistro w Starej Aptece
+          <span>Bielsko-Biała · Rynek 15/16</span>
+        </span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="#about">O nas</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#reviews">Opinie</a></li>
+        <li><a href="#info">Kontakt</a></li>
+        <li><a href="tel:+48882592160" class="nav-cta">Zadzwoń</a></li>
+      </ul>
+      <button class="nav-hamburger" aria-label="Otwórz menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile nav overlay -->
+  <div class="nav-mobile" role="dialog" aria-modal="true" aria-label="Menu nawigacyjne">
+    <button class="nav-mobile-close" aria-label="Zamknij menu">&#215;</button>
+    <a href="#about">O nas</a>
+    <a href="#menu">Menu</a>
+    <a href="#reviews">Opinie</a>
+    <a href="#info">Kontakt</a>
+    <a href="tel:+48882592160" class="btn btn-primary">Zadzwoń teraz</a>
+  </div>
+
+  <!-- ============================
+       HERO
+       ============================ -->
+  <section id="hero" aria-label="Nagłówek strony">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="star-icon">★</span>
+        4,7 · 181 opinii · Google Maps
+      </div>
+      <h1 class="hero-title">
+        Bistro
+        <em>w Starej Aptece</em>
+      </h1>
+      <p class="hero-tagline">
+        Autorska kuchnia, rzemieślnicze kawy i kameralna atmosfera zabytkowej apteki — w samym sercu Bielska-Białej.
+      </p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">
+          <span>&#9993;</span> Zobacz menu
+        </a>
+        <a href="tel:+48882592160" class="btn btn-outline">
+          <span>&#9742;</span> +48 882 592 160
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll" role="button" aria-label="Przewiń w dół">
+      <span>Odkryj</span>
+      <div class="hero-scroll-line" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- ============================
+       INFO STRIP
+       ============================ -->
+  <div class="info-strip" aria-label="Informacje podstawowe">
+    <div class="info-strip-inner">
+      <div class="info-item">
+        <span class="info-icon">&#128205;</span>
+        <div>
+          <strong>Rynek 15/16</strong><br>
+          43-300 Bielsko-Biała
+        </div>
+      </div>
+      <div class="info-item">
+        <span class="info-icon">&#128336;</span>
+        <div>
+          <strong>Czw–Pt</strong> 08:00–20:00<br>
+          <strong>Sob–Nd</strong> 09:00–20:00
+        </div>
+      </div>
+      <div class="info-item">
+        <span class="info-icon">&#128176;</span>
+        <div>
+          <strong>40–60 zł</strong> za osobę
+        </div>
+      </div>
+      <div class="info-item">
+        <span class="info-icon">&#9742;</span>
+        <a href="tel:+48882592160" style="color:inherit">
+          <strong>882 592 160</strong>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================
+       O NAS
+       ============================ -->
+  <section id="about" aria-labelledby="about-heading">
+    <div class="about-grid">
+      <div class="about-image-wrap reveal">
+        <div class="about-image-frame">
+          <img src="images/interior.svg" alt="Wnętrze Bistro w Starej Aptece — klimatyczna sala z historycznym wyposażeniem" loading="lazy" />
+          <div class="about-badge" aria-label="Ocena 4,7 na 5">
+            <span class="rating-num">4,7</span>
+            ★ Google
+          </div>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="section-eyebrow">Nasza historia</span>
+        <h2 class="section-title" id="about-heading">Smak wyjątkowości<br>w historycznym miejscu</h2>
+        <div class="divider-gold"></div>
+        <p class="section-subtitle reveal reveal-delay-1">
+          Bistro w Starej Aptece mieści się w zabytkowych wnętrzach dawnej apteki przy Rynku — jednym z najpiękniejszych miejsc Bielska-Białej. Łączymy szacunek dla tradycji z nowoczesnymi technikami kulinarnymi.
+        </p>
+        <p class="section-subtitle reveal reveal-delay-2" style="margin-top:1rem">
+          Oferujemy starannie opracowane menu sezonowe, rzemieślnicze kawy z podróży po świecie oraz autorskie napoje — zarówno alkoholowe, jak i bezalkoholowe.
+        </p>
+        <div class="about-features reveal reveal-delay-3">
+          <div class="feature-item">
+            <div class="feature-icon" aria-hidden="true">&#10022;</div>
+            <div>
+              <h4>Autorska kuchnia</h4>
+              <p>Menu tworzone przez szefa kuchni ze świeżych, lokalnych i sezonowych produktów.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon" aria-hidden="true">&#9749;</div>
+            <div>
+              <h4>Rzemieślnicze kawy</h4>
+              <p>Starannie dobrane kawy specialty, przygotowywane z pasją i precyzją.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon" aria-hidden="true">&#127793;</div>
+            <div>
+              <h4>Atmosfera starej apteki</h4>
+              <p>Klimatyczne wnętrza z historycznym charakterem i nowoczesnym komfortem.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       MENU
+       ============================ -->
+  <section id="menu" aria-labelledby="menu-heading">
+    <div class="menu-header">
+      <span class="section-eyebrow">Co u nas zjesz</span>
+      <h2 class="section-title" id="menu-heading">Nasze Menu</h2>
+      <div class="divider-gold"></div>
+      <p class="section-subtitle" style="margin:0 auto">
+        Karta sezonowa tworzona z pasją — od autorskich przystawek, przez dania główne, po rozgrzewające napoje.
+      </p>
+    </div>
+
+    <div class="menu-tabs" role="tablist" aria-label="Kategorie menu">
+      <button class="menu-tab active" role="tab" aria-selected="true"  data-tab="przystawki">Przystawki</button>
+      <button class="menu-tab"        role="tab" aria-selected="false" data-tab="zupy">Zupy</button>
+      <button class="menu-tab"        role="tab" aria-selected="false" data-tab="glowne">Dania główne</button>
+      <button class="menu-tab"        role="tab" aria-selected="false" data-tab="dzieci">Dla dzieci</button>
+      <button class="menu-tab"        role="tab" aria-selected="false" data-tab="napoje">Napoje</button>
+      <button class="menu-tab"        role="tab" aria-selected="false" data-tab="zestawy">Zestawy wigilijne</button>
+    </div>
+
+    <!-- Przystawki -->
+    <div id="menu-przystawki" class="menu-section active" role="tabpanel">
+      <p class="menu-section-title">Przystawki</p>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Krewetki Na Maśle</div>
+            <div class="menu-item-desc">z chrupką ryżową, sosem cytrusowym i pietruszką</div>
+          </div>
+          <div class="menu-item-price">37 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Tatar Z Tuńczyka</div>
+            <div class="menu-item-desc">z awokado</div>
+          </div>
+          <div class="menu-item-price">46 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Deska Serów</div>
+            <div class="menu-item-desc">staranna selekcja serów</div>
+          </div>
+          <div class="menu-item-price">99 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Deska Serów i Wędlin</div>
+            <div class="menu-item-desc">selekcja serów i regionalnych wędlin</div>
+          </div>
+          <div class="menu-item-price">199 zł</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Zupy -->
+    <div id="menu-zupy" class="menu-section" role="tabpanel">
+      <p class="menu-section-title">Zupy</p>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Krem Z Kalafiora</div>
+            <div class="menu-item-desc">z wędzonym twarogiem i oliwą szczypiorkową / 300 ml</div>
+          </div>
+          <div class="menu-item-price">27 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Krem Z Pieczonej Dyni</div>
+            <div class="menu-item-desc">z rozmarynem na mleku kokosowym / 300 ml</div>
+          </div>
+          <div class="menu-item-price">27 zł</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dania główne -->
+    <div id="menu-glowne" class="menu-section" role="tabpanel">
+      <p class="menu-section-title">Dania Główne</p>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Sałatka Panzanella</div>
+            <div class="menu-item-desc">pomidory, szalotka, czosnek, oliwki, kapary, papryka, winegret + dobierz ser Grana Padano i szynkę dojrzewającą</div>
+          </div>
+          <div class="menu-item-price">35 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Ravioli Gruszka Z Kalafiorem</div>
+            <div class="menu-item-desc">sos lazur z mascarpone i pistacją</div>
+          </div>
+          <div class="menu-item-price">48 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Pieczony Pstrąg</div>
+            <div class="menu-item-desc">z konfitowanym czosnkiem, cytryną i miodem, z pieczonymi ziemniakami</div>
+          </div>
+          <div class="menu-item-price">64 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Pierś Z Kurczaka</div>
+            <div class="menu-item-desc">z dyniowym gnocchi oraz warzywami retro — pasternak, seler, marchew, dynia, tapinambur, czerwona cebula</div>
+          </div>
+          <div class="menu-item-price">59 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Gnocchi Z Kozim Serem I Truflami</div>
+            <div class="menu-item-desc">z sosem szałwiowym</div>
+          </div>
+          <div class="menu-item-price">39 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Ossobuco</div>
+            <div class="menu-item-desc">z sosem gremolata, pieczonymi ziemniakami i buraczkami</div>
+          </div>
+          <div class="menu-item-price">109 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Stek Z Sezonowanej Wieprzowiny</div>
+            <div class="menu-item-desc">z sosem pieprzowym, kluskami i rukolą</div>
+          </div>
+          <div class="menu-item-price">79 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Makaron Fettuccine</div>
+            <div class="menu-item-desc">z burratą, pistacjami, świeżymi pomidorami i szpinakiem, oliwą i chilli w nitkach</div>
+          </div>
+          <div class="menu-item-price">43 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Pierogi Z Gęsiną I Truflami</div>
+            <div class="menu-item-desc">z musem jabłkowym z porto i jarmużem</div>
+          </div>
+          <div class="menu-item-price">59 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Pierogi Góralskie</div>
+            <div class="menu-item-desc">z konfiturą z czerwonej cebuli z chilli</div>
+          </div>
+          <div class="menu-item-price">49 zł</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dla dzieci -->
+    <div id="menu-dzieci" class="menu-section" role="tabpanel">
+      <p class="menu-section-title">Menu Dla Dzieci</p>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Pierogi Z Serem I Owocami</div>
+            <div class="menu-item-desc"></div>
+          </div>
+          <div class="menu-item-price">27 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Cepelinki Z Mięsem Wołowo-Wieprzowym</div>
+            <div class="menu-item-desc">podawane z bukietem warzyw</div>
+          </div>
+          <div class="menu-item-price">29 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Gofry Na Słodko</div>
+            <div class="menu-item-desc">z owocami i sosem waniliowym</div>
+          </div>
+          <div class="menu-item-price">32 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Kakao</div>
+            <div class="menu-item-desc">200 ml</div>
+          </div>
+          <div class="menu-item-price">8 zł</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Napoje -->
+    <div id="menu-napoje" class="menu-section" role="tabpanel">
+
+      <p class="menu-section-title">Rozgrzewające Bezalkoholowe</p>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Pomarańcza Z Cynamonem</div>
+            <div class="menu-item-desc">na bazie herbaty rooibos z kwiatem i owocem pomarańczy i laską cynamonu</div>
+          </div>
+          <div class="menu-item-price">21 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Ogień I Lód</div>
+            <div class="menu-item-desc">napar miętowy z imbirem, miodem i cytryną</div>
+          </div>
+          <div class="menu-item-price">21 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Wspomnienie Lata</div>
+            <div class="menu-item-desc">napar ziołowo-kwiatowy z miodem z chabrem bławatkiem</div>
+          </div>
+          <div class="menu-item-price">21 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Na Przeziębienie</div>
+            <div class="menu-item-desc">herbata malinowa z lipą, miodem, owocem pomarańczy i laską cynamonu</div>
+          </div>
+          <div class="menu-item-price">21 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Jesienny Relaks</div>
+            <div class="menu-item-desc">zielona herbata z miodem z nutą lawendy</div>
+          </div>
+          <div class="menu-item-price">21 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Na Odporność</div>
+            <div class="menu-item-desc">grzaniec owocowy jabłko-pigwa z przyprawami</div>
+          </div>
+          <div class="menu-item-price">21 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Yo-Ho</div>
+            <div class="menu-item-desc">herbata czarna rumowo-ziołowa</div>
+          </div>
+          <div class="menu-item-price">21 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Grzane Piwo Jasne 0%</div>
+            <div class="menu-item-desc">500 ml</div>
+          </div>
+          <div class="menu-item-price">20 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Grzane Wino Czerwone 0%</div>
+            <div class="menu-item-desc">200 ml</div>
+          </div>
+          <div class="menu-item-price">20 zł</div>
+        </div>
+      </div>
+
+      <p class="menu-section-title" style="margin-top:2.5rem">Kawy &amp; Matcha &amp; Czekolady</p>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Imbirowe Espresso Tonic</div>
+            <div class="menu-item-desc">tonik, kostki lodu, kawa 300 ml</div>
+          </div>
+          <div class="menu-item-price">24 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Latte Pierniczkowe</div>
+            <div class="menu-item-desc">z ciasteczkami korzennymi i bitą śmietaną 300 ml</div>
+          </div>
+          <div class="menu-item-price">24 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Pumpkin Spice Latte</div>
+            <div class="menu-item-desc">300 ml</div>
+          </div>
+          <div class="menu-item-price">21 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Pistacjowe Crunch Cappuccino</div>
+            <div class="menu-item-desc">z bitą śmietaną 200 ml</div>
+          </div>
+          <div class="menu-item-price">27 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Karmelowe Crunch Cappuccino</div>
+            <div class="menu-item-desc">z bitą śmietaną 200 ml</div>
+          </div>
+          <div class="menu-item-price">27 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Matcha Latte</div>
+            <div class="menu-item-desc">250 ml</div>
+          </div>
+          <div class="menu-item-price">25 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Matcha Aloesowa Na Zimno</div>
+            <div class="menu-item-desc">250 ml</div>
+          </div>
+          <div class="menu-item-price">28 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Lemon–Yuzu Matcha Na Zimno</div>
+            <div class="menu-item-desc">250 ml</div>
+          </div>
+          <div class="menu-item-price">28 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Czekolada Klasyczna</div>
+            <div class="menu-item-desc">ciemna na gęsto z przyprawami korzennymi, 200 ml (+ opcjonalnie bita śmietana)</div>
+          </div>
+          <div class="menu-item-price">20 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Czekolada Belgijska</div>
+            <div class="menu-item-desc">do picia: biała / mleczna / deserowa</div>
+          </div>
+          <div class="menu-item-price">20 zł</div>
+        </div>
+      </div>
+
+      <p class="menu-section-title" style="margin-top:2.5rem">Rozgrzewające Alkoholowe</p>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Grzany Miód Pitny</div>
+            <div class="menu-item-desc">z przyprawami korzennymi 200 ml</div>
+          </div>
+          <div class="menu-item-price">24 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Grzane Piwo</div>
+            <div class="menu-item-desc">jasne z miodem wiśnia-hibiskus / ciemne śliwkowe 500 ml</div>
+          </div>
+          <div class="menu-item-price">24 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Zestaw Degustacyjny Owocowych Nalewek</div>
+            <div class="menu-item-desc">6 × 40 ml</div>
+          </div>
+          <div class="menu-item-price">60 zł</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Grzane Wino</div>
+            <div class="menu-item-desc">czerwone korzenne / białe różane 200 ml</div>
+          </div>
+          <div class="menu-item-price">20 zł</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Zestawy wigilijne -->
+    <div id="menu-zestawy" class="menu-section" role="tabpanel">
+      <p class="menu-section-title">Zestawy Wigilijne</p>
+      <div class="menu-sets-grid">
+
+        <!-- MINI -->
+        <div class="menu-set-card reveal">
+          <div class="menu-set-header">
+            <div class="menu-set-name">Zestaw Mini</div>
+            <div class="menu-set-price">159 zł <span>/ os.</span></div>
+          </div>
+          <ul class="menu-set-items">
+            <li class="menu-set-item">Carpaccio Z Jelenia</li>
+            <li class="menu-set-item">Wegański Tatar Ryżowy</li>
+            <li class="menu-set-item">Krewetki Z Chrupką Ryżową</li>
+            <li class="menu-set-item">Barszczyk Wigilijny</li>
+            <li class="menu-set-item">Pieczony Pstrąg</li>
+            <li class="menu-set-item">Łosoś</li>
+            <li class="menu-set-item">Smażona Seleryba</li>
+            <li class="menu-set-item">Woda</li>
+          </ul>
+        </div>
+
+        <!-- MIDI -->
+        <div class="menu-set-card reveal reveal-delay-1">
+          <div class="menu-set-header">
+            <div class="menu-set-name">Zestaw Midi</div>
+            <div class="menu-set-price">199 zł <span>/ os.</span></div>
+          </div>
+          <ul class="menu-set-items">
+            <li class="menu-set-item">Carpaccio Z Jelenia</li>
+            <li class="menu-set-item">Wegański Tatar Ryżowy</li>
+            <li class="menu-set-item">Krewetki Z Chrupką Ryżową</li>
+            <li class="menu-set-item">Grzybowa</li>
+            <li class="menu-set-item">Barszcz Z Uszkami</li>
+            <li class="menu-set-item">Pieczony Pstrąg</li>
+            <li class="menu-set-item">Łosoś</li>
+            <li class="menu-set-item">Smażona Seleryba</li>
+            <li class="menu-set-item">Woda</li>
+            <li class="menu-set-item">Kieliszek Wina (alko / bezalko)</li>
+            <li class="menu-set-item">Kawa / Herbata</li>
+          </ul>
+        </div>
+
+        <!-- VIP -->
+        <div class="menu-set-card reveal reveal-delay-2">
+          <div class="menu-set-header" style="background: linear-gradient(135deg,#3d2510,#5a3018);">
+            <div class="menu-set-name" style="color:#FFD700">Zestaw VIP</div>
+            <div class="menu-set-price">299 zł <span>/ os.</span></div>
+          </div>
+          <ul class="menu-set-items">
+            <li class="menu-set-item">Carpaccio Z Jelenia</li>
+            <li class="menu-set-item">Wegański Tatar Ryżowy</li>
+            <li class="menu-set-item">Krewetki Z Chrupką Ryżową</li>
+            <li class="menu-set-item">Grzybowa</li>
+            <li class="menu-set-item">Barszcz Z Uszkami</li>
+            <li class="menu-set-item">Pieczony Pstrąg</li>
+            <li class="menu-set-item">Łosoś</li>
+            <li class="menu-set-item">Smażona Seleryba</li>
+            <li class="menu-set-item">Świąteczne Tiramisu</li>
+            <li class="menu-set-item">Ciasto Marchwiowo-Korzenne</li>
+            <li class="menu-set-item">Deska Serów + Owoce</li>
+            <li class="menu-set-item">Świąteczny Drink Powitalny</li>
+            <li class="menu-set-item">Kieliszek Wina (alko / bezalko)</li>
+            <li class="menu-set-item">Kawa / Herbata + Woda</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       OPINIE
+       ============================ -->
+  <section id="reviews" aria-labelledby="reviews-heading">
+    <div class="reviews-header">
+      <span class="section-eyebrow">Co mówią goście</span>
+      <h2 class="section-title" id="reviews-heading">Opinie</h2>
+      <div class="divider-gold"></div>
+    </div>
+    <div class="reviews-rating-big reveal" aria-label="Ocena 4,7 na podstawie 181 opinii">
+      <div class="reviews-num">4,7</div>
+      <div>
+        <div class="reviews-stars" aria-hidden="true">★★★★★</div>
+        <div class="reviews-count">181 opinii · Google Maps</div>
+      </div>
+    </div>
+    <div class="reviews-grid">
+
+      <article class="review-card reveal">
+        <div class="review-stars" aria-label="5 gwiazdek">★★★★★</div>
+        <p class="review-text">
+          Cudowne miejsce! Jedzenie rewelacyjne, obsługa miła i pomocna. Klimat zabytkowej apteki naprawdę robi wrażenie. Wrócimy na pewno!
+        </p>
+        <div class="review-author">Anna K.</div>
+        <div class="review-date">Google Maps</div>
+      </article>
+
+      <article class="review-card reveal reveal-delay-1">
+        <div class="review-stars" aria-label="5 gwiazdek">★★★★★</div>
+        <p class="review-text">
+          Pyszne pierogi z gęsiną i truflami — coś absolutnie wyjątkowego. Kawa pistacjowa crunch cappuccino to obowiązek. Niesamowita atmosfera!
+        </p>
+        <div class="review-author">Piotr W.</div>
+        <div class="review-date">Google Maps</div>
+      </article>
+
+      <article class="review-card reveal reveal-delay-2">
+        <div class="review-stars" aria-label="5 gwiazdek">★★★★★</div>
+        <p class="review-text">
+          Ossobuco było perfekcyjne — mięso rozpadało się w ustach. Napoje rozgrzewające są genialne, szczególnie "Na Przeziębienie". Polecam wszystkim!
+        </p>
+        <div class="review-author">Marta L.</div>
+        <div class="review-date">Google Maps</div>
+      </article>
+
+      <article class="review-card reveal">
+        <div class="review-stars" aria-label="5 gwiazdek">★★★★★</div>
+        <p class="review-text">
+          Byłam tu kilka razy i za każdym razem wychodzę zachwycona. Menu sezonowe to strzał w dziesiątkę. Ravioli gruszka z kalafiorem — miłość od pierwszego kęsa.
+        </p>
+        <div class="review-author">Katarzyna R.</div>
+        <div class="review-date">Google Maps</div>
+      </article>
+
+      <article class="review-card reveal reveal-delay-1">
+        <div class="review-stars" aria-label="5 gwiazdek">★★★★★</div>
+        <p class="review-text">
+          Idealne miejsce na rodzinne wyjście. Dzieci zachwyciły się goframi, a my delektowaliśmy się stekiem. Obsługa super życzliwa. Już nie mogę czekać na kolejną wizytę!
+        </p>
+        <div class="review-author">Tomasz M.</div>
+        <div class="review-date">Google Maps</div>
+      </article>
+
+      <article class="review-card reveal reveal-delay-2">
+        <div class="review-stars" aria-label="4 gwiazdki">★★★★☆</div>
+        <p class="review-text">
+          Klimat miejsca jest naprawdę wyjątkowy — czuć historię każdego kąta tej apteki. Makaron fettuccine z burratą to prawdziwa przyjemność. Wrócę tu zdecydowanie.
+        </p>
+        <div class="review-author">Ewa D.</div>
+        <div class="review-date">Google Maps</div>
+      </article>
+
+    </div>
+    <p class="reviews-source">Opinie zaczerpnięte z Google Maps</p>
+  </section>
+
+  <!-- ============================
+       INFORMACJE I MAPA
+       ============================ -->
+  <section id="info" aria-labelledby="info-heading">
+    <div class="info-section-inner">
+
+      <div class="info-col reveal">
+        <span class="section-eyebrow">Znajdź nas</span>
+        <h2 id="info-heading">Informacje praktyczne</h2>
+        <div class="divider-gold"></div>
+
+        <div class="info-block">
+          <h3>Godziny otwarcia</h3>
+          <table class="hours-table" aria-label="Godziny otwarcia">
+            <tbody>
+              <tr><td>Poniedziałek</td><td>Zamknięte</td></tr>
+              <tr><td>Wtorek</td><td>Zamknięte</td></tr>
+              <tr><td>Środa</td><td>Zamknięte</td></tr>
+              <tr><td>Czwartek</td><td>08:00 – 20:00</td></tr>
+              <tr><td>Piątek</td><td>08:00 – 20:00</td></tr>
+              <tr><td>Sobota</td><td>09:00 – 20:00</td></tr>
+              <tr><td>Niedziela</td><td>09:00 – 20:00</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="info-block">
+          <h3>Kontakt</h3>
+          <div class="contact-links">
+            <a href="tel:+48882592160" class="contact-link">
+              <span class="cl-icon" aria-hidden="true">&#9742;</span>
+              +48 882 592 160
+            </a>
+            <a href="https://www.google.com/maps/place/Rynek+15%2F16,+43-300+Bielsko-Bia%C5%82a" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span class="cl-icon" aria-hidden="true">&#128205;</span>
+              Rynek 15/16, 43-300 Bielsko-Biała
+            </a>
+            <a href="https://www.instagram.com/bistro_w_starej_aptece/" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span class="cl-icon" aria-hidden="true">&#128247;</span>
+              @bistro_w_starej_aptece
+            </a>
+            <a href="https://www.facebook.com/p/Bistro-w-Starej-Aptece-61572559880994/" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span class="cl-icon" aria-hidden="true">&#128196;</span>
+              Bistro w Starej Aptece
+            </a>
+          </div>
+        </div>
+
+        <div class="info-block">
+          <h3>Opcje obsługi</h3>
+          <div class="services-list">
+            <span class="service-badge">&#127829; Na miejscu</span>
+            <span class="service-badge">&#128230; Odbiór</span>
+            <span class="service-badge">&#128666; Dostawa</span>
+          </div>
+        </div>
+
+        <div class="info-block">
+          <h3>Ceny</h3>
+          <p style="font-size:0.9rem;color:var(--color-cream-2)">Średnio <strong style="color:var(--color-gold)">40–60 zł</strong> za osobę (potwierdzone przez 103 osoby)</p>
+        </div>
+      </div>
+
+      <div class="info-col reveal reveal-delay-1">
+        <div class="map-embed" aria-label="Mapa lokalizacji bistro">
+          <div class="map-placeholder">
+            <div class="map-pin" aria-hidden="true">&#128205;</div>
+            <strong style="color:var(--color-cream);font-size:1rem">Rynek 15/16</strong>
+            <p>43-300 Bielsko-Biała</p>
+            <a
+              href="https://www.google.com/maps/place/Bistro+w+Starej+Aptece/@49.8225,19.0449,17z"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="map-open-btn"
+              aria-label="Otwórz mapę w Google Maps"
+            >
+              Otwórz w Google Maps &#8599;
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================
+       SOCIAL / CTA
+       ============================ -->
+  <section id="social" aria-labelledby="social-heading">
+    <div class="social-inner">
+      <span class="section-eyebrow">Obserwuj nas</span>
+      <h2 class="section-title" id="social-heading" style="margin-bottom:0.75rem">Bądź na bieżąco</h2>
+      <div class="divider-gold" style="margin:1rem auto 1.5rem"></div>
+      <p class="section-subtitle reveal">
+        Śledź nas na Instagramie i Facebooku, by być pierwszym, który pozna nowe dania, sezonowe menu i specjalne okazje.
+      </p>
+      <div class="social-links reveal reveal-delay-1">
+        <a
+          href="https://www.instagram.com/bistro_w_starej_aptece/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-btn instagram"
+          aria-label="Obserwuj nas na Instagramie"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+          Instagram
+        </a>
+        <a
+          href="https://www.facebook.com/p/Bistro-w-Starej-Aptece-61572559880994/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-btn facebook"
+          aria-label="Polub nas na Facebooku"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+          </svg>
+          Facebook
+        </a>
+      </div>
+
+      <div class="cta-strip reveal">
+        <h3>Rezerwacje i zapytania</h3>
+        <p>Zadzwoń do nas lub napisz — z przyjemnością odpowiemy na wszelkie pytania i pomożemy zaplanować Twoją wizytę.</p>
+        <a href="tel:+48882592160" class="btn btn-primary">
+          &#9742; Zadzwoń: 882 592 160
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       FOOTER
+       ============================ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">
+        Bistro w Starej Aptece
+        <span>Rynek 15/16 · Bielsko-Biała</span>
+      </div>
+      <nav class="footer-links" aria-label="Linki w stopce">
+        <a href="#about">O nas</a>
+        <a href="#menu">Menu</a>
+        <a href="#reviews">Opinie</a>
+        <a href="#info">Kontakt</a>
+      </nav>
+      <div class="footer-copy">
+        &copy; 2025 Bistro w Starej Aptece
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
